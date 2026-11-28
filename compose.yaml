@@ -15,7 +15,7 @@ services:
     image: skylight
     restart: unless-stopped
     ports:
-      - "3000:3000"
+      - "3030:3000"
     environment:
       DATA_SOURCE: api
       # DATA_SOURCE: radio
